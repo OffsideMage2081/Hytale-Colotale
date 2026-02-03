@@ -1,0 +1,18 @@
+{
+    "Group": "HytaleModding",
+    "Name": "ExamplePlugin",
+    "Version": "0.0.1",
+    "Description": "My attempt at making a Minecolonies-like mod",
+    "Authors": [
+        {
+            "Name": "Rasta"
+        }
+    ],
+    "Website": "https://github.com/OffsideMage2081/Hytale-Colotale",
+    "DisabledByDefault": false,
+    "IncludesAssetPack": false,
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "ServerVersion": "*",
+    "Main": "dev.hytalemodding.ExamplePlugin"
+}
